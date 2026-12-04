@@ -1,4 +1,4 @@
-# Results check 2026-12-01
+# Results check 2026-12-04
 
 6 races finished in the last 21 days.
 
@@ -8,4 +8,3 @@
 - MotoGP Portuguese Grand Prix 2026: results page updated
 - MotoGP Valencia Grand Prix 2026: results page updated
 - Qatar Grand Prix 2026: results page updated
-- Abu Dhabi Grand Prix 2026: results page saved before the race
