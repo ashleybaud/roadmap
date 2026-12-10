@@ -46,34 +46,34 @@
   "hash": "516c5bff89f1665b",
   "first": "2026-11-17",
   "fresh": true,
-  "checked": "2026-12-08"
+  "checked": "2026-12-10"
  },
  "motogp-portuguese-grand-prix-2026": {
   "link": "https://www.motogp.com/en/world-standing/2026/motogp/championship-standings",
   "hash": "c00124e32218ecc7",
   "first": "2026-11-17",
   "fresh": true,
-  "checked": "2026-12-08"
+  "checked": "2026-12-10"
  },
  "motogp-valencia-grand-prix-2026": {
   "link": "https://www.motogp.com/en/world-standing/2026/motogp/championship-standings",
   "hash": "c00124e32218ecc7",
   "first": "2026-11-24",
   "fresh": true,
-  "checked": "2026-12-08"
+  "checked": "2026-12-10"
  },
  "qatar-grand-prix-2026": {
   "link": "https://www.formula1.com/en/results/2026/races",
   "hash": "516c5bff89f1665b",
   "first": "2026-11-24",
   "fresh": true,
-  "checked": "2026-12-08"
+  "checked": "2026-12-10"
  },
  "abu-dhabi-grand-prix-2026": {
   "link": "https://www.formula1.com/en/results/2026/races",
   "hash": "516c5bff89f1665b",
   "first": "2026-12-01",
   "fresh": true,
-  "checked": "2026-12-08"
+  "checked": "2026-12-10"
  }
 }
