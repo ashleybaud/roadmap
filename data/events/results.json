@@ -60,20 +60,20 @@
   "hash": "925c4c17efa026b9",
   "first": "2026-11-24",
   "fresh": true,
-  "checked": "2026-12-11"
+  "checked": "2026-12-16"
  },
  "qatar-grand-prix-2026": {
   "link": "https://www.formula1.com/en/results/2026/races",
-  "hash": "516c5bff89f1665b",
+  "hash": "10f491b09153d187",
   "first": "2026-11-24",
   "fresh": true,
-  "checked": "2026-12-11"
+  "checked": "2026-12-16"
  },
  "abu-dhabi-grand-prix-2026": {
   "link": "https://www.formula1.com/en/results/2026/races",
-  "hash": "516c5bff89f1665b",
+  "hash": "10f491b09153d187",
   "first": "2026-12-01",
   "fresh": true,
-  "checked": "2026-12-11"
+  "checked": "2026-12-16"
  }
 }
