@@ -1,4 +1,4 @@
-# Results check 2026-12-24
+# Results check 2026-12-25
 
 1 races finished in the last 21 days.
 
