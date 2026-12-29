@@ -1,5 +1,5 @@
-# Results check 2026-12-25
+# Results check 2026-12-29
 
-1 races finished in the last 21 days.
+0 races finished in the last 21 days.
 
-- Abu Dhabi Grand Prix 2026: results page updated
+- nothing to do
